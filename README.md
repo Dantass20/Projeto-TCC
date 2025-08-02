@@ -1,6 +1,6 @@
 Trabalho De Conclusão de Curso.
 
-Lingugens e Tecnologias Utilizadas
+Linguagens e Tecnologias Utilizadas
 - Php
 - JavaScript
 - MySQL
